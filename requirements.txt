@@ -1,0 +1,8 @@
+pandas
+matplotlib
+tqdm
+transformers
+torch
+wowool-semantic-themes
+wowool-topic-identifier
+jupyter
