@@ -1,0 +1,14 @@
+# Datos con derechos de autor
+*.csv
+
+# Archivos generados para revisión
+revision_*.txt
+
+# Archivos temporales
+.ipynb_checkpoints/
+.venv/
+
+# Otros archivos temporales
+venv/
+__pycache__/
+.DS_Store
